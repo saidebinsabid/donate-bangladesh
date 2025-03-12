@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate Bangladesh</title>
+    <!-- tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- DaisyUI -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.24/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <!--  customize class -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        clifford: '#da373d',
+                    },
+                    fontFamily: {
+                        fontLexend: ["Lexend", "serif"],
+                    },
+                }
+            }
+        }
+    </script>
+
+<body class="class=" font-fontLexend"">
+    <header>
+        <section>
+            <nav class="bg-[#F9F7F3]">
+                <ul class="flex justify-between mx-10 py-8">
+                    <a href="blog.html"><button
+                            class="bg-[#B4F461] px-5 py-2 rounded-lg font-semibold">Blog</button></a>
+                    <div class="hidden md:flex">
+                        <img class="w-10 h-10 my-auto" src="assets/logo.png" alt="">
+                        <h1 class="my-auto pl-3 font-semibold">Donate Bangladesh</h1>
+                    </div>
+                    <a href="index.html"><button class="btn btn-circle btn-outline">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M6 18L18 6M6 6l12 12" />
+                            </svg>
+                        </button></a>
+                </ul>
+            </nav>
+        </section>
+    </header>
+    <section class="mx-auto w-10/12 md:w-11/12 my-24">
+        <div class="container mx-auto space-y-8">
+
+            <div>
+                <h2 class="text-xl font-bold mb-2">What is the Document Object Model (DOM)?</h2>
+                <p class="text-gray-700">
+                    The Document Object Model (DOM) is a programming interface for web documents. It represents the page
+                    structure as a tree of objects, allowing programs to access and manipulate the document's content,
+                    structure, and style.
+                </p>
+            </div>
+            <div>
+                <h2 class="text-xl font-bold mb-2">How do you select an element from the DOM?</h2>
+                <p class="text-gray-700">
+                    To select an element from the DOM, you can use JavaScript methods such as
+                    <code>document.getElementById()</code>, <code>document.getElementsByClassName()</code>, or
+                    <code>document.querySelector()</code>. These methods help you find and interact with specific
+                    elements.
+                </p>
+            </div>
+            <div>
+                <h2 class="text-xl font-bold mb-2">What is event delegation in the context of the DOM, and why is it
+                    useful?</h2>
+                <p class="text-gray-700">
+                    Event delegation refers to the technique of assigning a single event listener to a parent element
+                    rather than individual child elements. It is useful because it improves performance, especially when
+                    dynamically adding or removing elements.
+                </p>
+            </div>
+            <div>
+                <h2 class="text-xl font-bold mb-2">How do you manipulate an element's attributes and styles using the
+                    DOM?</h2>
+                <p class="text-gray-700">
+                    You can manipulate an element’s attributes and styles using the DOM by using methods like
+                    <code>.setAttribute()</code> to change attributes and <code>.style</code> to modify inline styles.
+                    For example, you can change the background color of an element using
+                    <code>element.style.backgroundColor = "red"</code>.
+                </p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="bg-[#F9F7F3]  py-16 w-auto"></div>
+    </footer>
+</body>
+
+</html>

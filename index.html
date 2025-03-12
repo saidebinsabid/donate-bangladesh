@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate Bangladesh</title>
+  <!-- tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- DaisyUI -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.24/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+  <!--  customize class -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            clifford: '#da373d',
+          },
+          fontFamily: {
+            fontLexend: ["Lexend", "serif"],
+          },
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="font-fontLexend">
+  <header class="fixed top-0 left-0 w-screen z-50">
+    <section>
+      <nav class="bg-[#F9F7F3]">
+        <ul class="flex justify-between mx-10 py-8">
+          <a href="blog.html"><button class="bg-[#B4F461] px-5 py-2 rounded-lg font-semibold">Blog</button></a>
+          <div class="hidden md:flex">
+            <img class="w-10 h-10 my-auto" src="assets/logo.png" alt="">
+            <h1 class="my-auto pl-3 font-semibold">Donate Bangladesh</h1>
+          </div>
+          <div class="flex">
+            <img class="w-8 h-8 my-auto" src="assets/coin.png" alt="">
+            <h1 class="my-auto pl-3"> <span id="account-value">5500</span> BDT</h1>
+          </div>
+        </ul>
+      </nav>
+    </section>
+  </header>
+  <main class="min-h-screen">
+    <section class="pt-36 w-10/12 md:w-11/12 mx-auto">
+      <div class="flex justify-center">
+        <div id="donation-btn" class="border-2 rounded-lg  mr-10"><button
+            class="px-8 py-3 font-semibold">Donation</button></div>
+        <div id="history-btn" class="border-2 rounded-lg"><button class="px-8 py-3">History</button></div>
+      </div>
+    </section>
+    <section id="donation-section" class="mx-auto w-10/12 md:w-11/12 mb-24 relative">
+      <dialog id="my_modal_1" class="modal">
+        <div class="modal-box text-center">
+          <h1 class="py-3 font-bold text-3xl">Congrats!</h1>
+          <img class="mx-auto pb-2" src="assets/coin.png" alt="">
+          <p class="pb-2">You Have Donated for Humankind</p>
+          <p class="pb-2 font-bold">Successfully</p>
+          <form method="dialog">
+            <button class="btn mt-2 mb-5">Close Conformation</button>
+          </form>
+        </div>
+        </div>
+      </dialog>
+      <!-- card 1 -->
+      <div class="border-2 md:w-10/12 mx-auto mt-10 rounded-xl">
+        <div class="flex gap-3 md:gap-20 px-5 py-10 flex-col lg:flex-row">
+          <img src="assets/noakhali.png" class="" />
+          <div class="my-auto">
+            <div class="flex my-6 py-1 bg-gray-100 w-[130px] rounded-lg">
+              <img class="ml-2 w-5 h-5 my-auto" src="assets/coin.png" alt="">
+              <h1 class="my-auto pl-3"><span id="show-donate-amount">0</span> BDT</h1>
+            </div>
+            <h1 id="flood-noakhali" class="font-bold">Donate for Flood at Noakhali, Bangladesh</h1>
+            <p class="py-6">
+              The recent floods in Noakhali have caused significant damage tohomes infrastructure. Your donation will
+              help provide essential supplies and to those affected by this disaster. Every contribution, big or small,
+              makes difference. Please join us in supporting the relief efforts and making a positive impact on the
+              lives of those in need.
+            </p>
+            <input id="donation-amount" type="number" placeholder="Write Donation Amount"
+              class="input input-bordered w-full" required />
+            <button id="donate-btn" class="mt-6 py-3 rounded-lg w-full bg-[#B4F461] font-semibold">Donate Now</button>
+          </div>
+        </div>
+      </div>
+      <!-- card 2 -->
+      <div class="border-2 md:w-10/12 mx-auto mt-10 rounded-xl">
+        <div class="flex gap-3 md:gap-20 px-5 py-10 flex-col lg:flex-row">
+          <img src="assets/feni.png" class="" />
+          <div class="my-auto">
+            <div class="flex my-6 py-1 bg-gray-100 w-[130px] rounded-lg">
+              <img class="ml-2 w-5 h-5 my-auto" src="assets/coin.png" alt="">
+              <h1 class="my-auto pl-3"><span id="show-donate-amount2">600</span> BDT</h1>
+            </div>
+            <h1 id="flood-relief" class="font-bold">Donate for Flood Relief in Feni,Bangladesh</h1>
+            <p class="py-6">
+              The recent floods in Feni have devastated local communities, leading to severe disruption and loss. Your
+              generous donation will help provide immediate aid, including food, clean water, and medical supplies, to
+              those affected by this calamity. Together, we can offer crucial support and help rebuild lives in the
+              aftermath of this disaster. Every contribution counts towards making a real difference. Please consider
+              donating today to assist those in urgent need.
+            </p>
+            <input id="donation-amount2" type="number" placeholder="Write Donation Amount"
+              class="input input-bordered w-full" required />
+            <button id="donate-btn2" class="mt-6 py-3 rounded-lg w-full bg-[#B4F461] font-semibold">Donate Now</button>
+          </div>
+        </div>
+      </div>
+      <!-- card 3 -->
+      <div class="border-2 md:w-10/12 mx-auto mt-10 rounded-xl">
+        <div class="flex gap-3 md:gap-20 px-5 py-10 flex-col lg:flex-row">
+          <img src="assets/quota-protest.png" class="" />
+          <div class="my-auto">
+            <div class="flex my-6 py-1 bg-gray-100 w-[130px] rounded-lg">
+              <img class="ml-2 w-5 h-5 my-auto" src="assets/coin.png" alt="">
+              <h1 class="my-auto pl-3"><span id="show-donate-amount3">2400</span> BDT</h1>
+            </div>
+            <h1 id="quota-movement" class="font-bold">Aid for Injured in the Quota Movement</h1>
+            <p class="py-6">
+              The recent Quota movement has resulted in numerous injuries and significant hardship for many individuals.
+              Your support is crucial in providing medical assistance, rehabilitation, and necessary supplies to those
+              affected. By contributing, you help ensure that injured individuals receive the care and support they need
+              during this challenging time. Every donation plays a vital role in alleviating theirsuffering and aiding
+              in their recovery. Please consider making a donation to support these brave individuals in their time of
+              need.
+            </p>
+            <input id="donation-amount3" type="number" placeholder="Write Donation Amount"
+              class="input input-bordered w-full" required />
+            <button id="donate-btn3" class="mt-6 py-3 rounded-lg w-full bg-[#B4F461] font-semibold">Donate Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="transaction-history" class="mx-auto w-10/12 md:w-11/12 mb-24">
+      <div class="border-2 md:w-9/12 mx-auto mt-10 rounded-xl">
+        <div class="p-6">
+          <h1 class="py-3 font-bold text-lg">96500 Taka is Donated for famine-2024 at Feni, Bangladesh</h1>
+          <h1 class="text-gray-500">Date : Tue Sep 17 2024 08:39:11 GMT +0600 (Bangladesh Standard Time)</h1>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="bg-[#F9F7F3]  py-16 w-auto"></div>
+  </footer>
+  <script src="utilities/utilities.js"></script>
+  <script src="Js/toggle.js"></script>
+  <script src="Js/donate.js"></script>
+</body>
+
+</html>
